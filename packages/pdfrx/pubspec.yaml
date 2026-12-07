@@ -14,7 +14,13 @@ environment:
 resolution: workspace
 
 dependencies:
-  pdfrx_engine: ^0.10.4
+  # soliplex fork: the engine from this same commit, for #911's API, until
+  # pdfrx_engine releases it.
+  pdfrx_engine:
+    git:
+      url: https://github.com/soliplex/pdfrx.git
+      ref: pr911-36e9a158
+      path: packages/pdfrx_engine
   pdfium_flutter: ^0.4.4
   collection: ^1.19.1
   crypto: ^3.0.7
